@@ -248,7 +248,7 @@ My aliases and terminal colors worked and sudo whoami returned root. I was also 
 
 ## AUR package
 
-For the AUR package I chose pokemon-colorscripts-git, which displays colored Pokemon art in the terminal. I plan to install it during my walkthrough video using these commands while logged into my sami account.
+For the AUR package I chose pokemon-colorscripts-git, which displays colored Pokemon art in the terminal. I successfully installed it during my walkthrough video using the following commands while logged into my sami account.
 
 ```bash
 # download the package build files
